@@ -1,21 +1,17 @@
 {
-  "name": "assignment5",
+  "name": "assignment8",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "GraphQL API for Assignment 8",
   "type": "module",
+  "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "dev": "nodemon app.js",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "express": "^5.1.0",
-    "express-rate-limit": "^8.2.1",
-    "swagger-ui-express": "^5.0.1",
-    "yamljs": "^0.3.0"
+    "@apollo/server": "^5.0.0",
+    "graphql": "^16.8.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.11"
